@@ -1,6 +1,6 @@
 defmodule Plexy.Config do
   @moduledoc """
-  Provides access to a hard coded config value, a value stored as a environment
+  Provides access to a hard coded config value, a value stored as an environment
   variable on the current system at runtime or a default provided value.
 
   The config.exs can look like this
@@ -10,8 +10,8 @@ defmodule Plexy.Config do
         port: {:system, "PORT", 5000},
         normal: "normal"
 
-  When using this modules `get/3` function, System.get_env("REDIS_URL") will be
-  ran at runtime.
+  When using this module's `get/3` function, System.get_env("REDIS_URL") will be
+  run at runtime.
   """
 
   alias __MODULE__
@@ -105,7 +105,7 @@ defmodule Plexy.Config do
   end
 
   @doc """
-  Like `get/3` except it attempts to convert the value to an bool.
+  Like `get/3` except it attempts to convert the value to a bool.
 
   ## Examples
 

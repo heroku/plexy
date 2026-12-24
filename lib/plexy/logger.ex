@@ -35,7 +35,7 @@ defmodule Plexy.Logger do
   end
 
   @doc """
-  Logs a info message with the given metric as a count.
+  Logs an info message with the given metric as a count.
 
   ## Examples
 
@@ -49,7 +49,7 @@ defmodule Plexy.Logger do
   end
 
   @doc """
-  Logs a info message and tags it as `metric`.
+  Logs an info message and tags it as `metric`.
 
   ## Examples
 
@@ -61,7 +61,7 @@ defmodule Plexy.Logger do
   end
 
   @doc """
-  Logs a info message the amount of time in milliseconds required to run
+  Logs an info message with the amount of time in milliseconds required to run
   the given function and tags it as `metric`.
 
   ## Examples
