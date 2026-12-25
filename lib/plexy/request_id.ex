@@ -1,7 +1,7 @@
 defmodule Plexy.RequestId do
   @moduledoc """
   A plug that reads from specified `:req_headers` for given request ids,
-  prepends a new generated one, and adds all as a comma separated list to the
+  prepends a newly generated one, and adds all as a comma separated list to the
   specified res_header.
   """
   alias Plug.Conn
@@ -12,7 +12,7 @@ defmodule Plexy.RequestId do
   @doc """
   Initializes the plug.
 
-  Returns a configuration map with specified `:req_headers` and `:res_headers`
+  Returns a configuration map with specified `:req_headers` and `:res_header`
   for use by the other functions.
   """
   def init(opts) do
@@ -26,8 +26,8 @@ defmodule Plexy.RequestId do
   end
 
   @doc """
-  Reads `:res_headers`, injects a new uuid, than adds them all to the specified
-  `:res_headers` and the conn's `:assigns`.
+  Reads `:req_headers`, injects a new uuid, then adds them all to the specified
+  `:res_header` and the conn's `:assigns`.
   """
   def call(conn, config) do
     conn
